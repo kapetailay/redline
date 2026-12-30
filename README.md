@@ -1,4 +1,9 @@
-<p align="center"><img src="logo.png" width="128" alt="Redline logo"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/panel-dark.png">
+  <img align="right" width="300" src="images/panel-light.png" alt="The Redline panel: boost slider at 50%, Auto, Voice and Music modes, a Compare with original button, and a level slider for each app">
+</picture>
+
+<img src="logo.png" width="72" alt="Redline logo">
 
 # Redline
 
@@ -10,13 +15,14 @@ Needs a Mac with an Apple chip (M1 or newer) and macOS 26 or later.
 
 ## What it does
 
-- Makes your Mac speakers louder than 100%.
-- Boosts everything, or sets the level for each app.
-- Has sound modes for voice and music.
-- Lets your volume keys keep going past 100%.
-- Tunes itself to your speaker with a short test sound.
-- Compares Redline with the original at the same loudness, so you can hear what it does to the sound.
-- Limits the boost on headphones.
+- **One slider past 100%.** Drag it, or let your volume keys keep going.
+- **Auto, Voice and Music.** Pick what the sound is tuned for.
+- **Compare with original.** Hear both at the same loudness, so you judge the sound and not the volume.
+- **A level for each app.** Turn up a quiet call without turning up the music.
+- **Tuned to your speaker.** One short test sound sets it up.
+- **Headphone limit.** The boost starts at zero and is capped lower.
+
+<br clear="both">
 
 ## How much louder?
 
