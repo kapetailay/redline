@@ -20,15 +20,16 @@ Needs a Mac with an Apple chip (M1 or newer) and macOS 26 or later.
 
 ## How much louder?
 
-Measured with a microphone on one MacBook, against normal macOS sound at 100% volume:
+It depends on how quiet the sound is to begin with. The quieter it is, the more Redline can add. These compare Redline at 100% boost with normal macOS sound, both at full Mac volume, on one MacBook:
 
-| Sound | Louder by |
-|---|---|
-| Voice | about 8 dB |
-| Video | about 10 dB |
-| Loud music | about 5 dB |
+| Sound | Louder by | Sounds like |
+|---|---|---|
+| Quiet voice, such as a quiet video or call | about 14 to 19 dB (calculated) | roughly 2.5 to 3.5 times as loud |
+| Voice at a normal level | about 8 dB (measured) | almost twice as loud |
+| Music at a typical video level | about 10 dB (measured) | twice as loud |
+| Music that is already loud | about 5 dB (measured) | almost 1.5 times as loud |
 
-10 dB sounds roughly twice as loud. Your Mac may differ. Music that is already loud gains the least.
+"Measured" means recorded in a room with a microphone. "Calculated" means worked out from those recordings and Redline's sound engine for voice 6 to 12 dB quieter, not recorded yet. "Times as loud" uses the common rule that 10 dB sounds twice as loud. Your Mac may differ.
 
 ## Install
 
