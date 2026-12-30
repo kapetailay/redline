@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.redline.test</string>
+<key>CFBundleName</key><string>Redline</string>
+<key>CFBundleExecutable</key><string>Redline</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSUIElement</key><true/>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>NSAudioCaptureUsageDescription</key><string>Redline processes the sound your apps play so it can make it louder. Nothing is saved.</string>
+<key>NSMicrophoneUsageDescription</key><string>Redline listens to your speakers for a few seconds while Speaker Fit tunes the sound. Nothing is saved.</string>
+</dict></plist>

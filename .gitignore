@@ -1,0 +1,4 @@
+build/
+tools/clips/
+*.bak
+.DS_Store
