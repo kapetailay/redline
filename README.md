@@ -1,11 +1,9 @@
+# <img src="logo.png" width="48" align="center" alt="Redline logo"> Redline
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/panel-dark.png">
-  <img align="right" width="300" src="images/panel-light.png" alt="The Redline panel: boost slider at 50%, Auto, Voice and Music modes, a Compare with original button, and a level slider for each app">
+  <img align="right" width="250" src="images/panel-light.png" alt="The Redline panel: boost slider at 50%, Auto, Voice and Music modes, a Compare with original button, and a level slider for each app">
 </picture>
-
-<img src="logo.png" width="72" alt="Redline logo">
-
-# Redline
 
 A free, open source volume booster for Mac. No price, no trial, no ads.
 
@@ -13,7 +11,7 @@ A free, open source volume booster for Mac. No price, no trial, no ads.
 
 Needs a Mac with an Apple chip (M1 or newer) and macOS 26 or later.
 
-## What it does
+### What it does
 
 - **One slider past 100%.** Drag it, or let your volume keys keep going.
 - **Auto, Voice and Music.** Pick what the sound is tuned for.
