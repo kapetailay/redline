@@ -1,8 +1,8 @@
-# <img src="logo.png" width="48" align="center" alt="Redline logo"> Redline
+# <img src="logo.png" width="48" align="absmiddle" alt="Redline logo"> Redline
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/panel-dark.png">
-  <img align="right" width="250" src="images/panel-light.png" alt="The Redline panel: boost slider at 50%, Auto, Voice and Music modes, a Compare with original button, and a level slider for each app">
+  <img align="right" width="270" hspace="40" vspace="12" src="images/panel-light.png" alt="The Redline panel: boost slider at 50%, Auto, Voice and Music modes, a Compare with original button, and a level slider for each app">
 </picture>
 
 A free, open source volume booster for Mac. No price, no trial, no ads.
