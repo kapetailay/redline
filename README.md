@@ -24,12 +24,12 @@ It depends on how quiet the sound is to begin with. The quieter it is, the more 
 
 | Sound | Louder by | Sounds like |
 |---|---|---|
-| Quiet voice, such as a quiet video or call | about 14 to 19 dB (calculated) | roughly 2.5 to 3.5 times as loud |
-| Voice at a normal level | about 8 dB (measured) | almost twice as loud |
-| Music at a typical video level | about 10 dB (measured) | twice as loud |
-| Music that is already loud | about 5 dB (measured) | almost 1.5 times as loud |
+| Quiet voice, such as a quiet video or call | about 14 to 18 dB | roughly 2.5 to 3.5 times as loud |
+| Voice at a normal level | about 8 to 10 dB | about twice as loud |
+| Music at a typical video level | about 10 dB | twice as loud |
+| Music that is already loud | about 5 dB | almost 1.5 times as loud |
 
-"Measured" means recorded in a room with a microphone. "Calculated" means worked out from those recordings and Redline's sound engine for voice 6 to 12 dB quieter, not recorded yet. "Times as loud" uses the common rule that 10 dB sounds twice as loud. Your Mac may differ.
+All of these were recorded in a room with the Mac's own microphone, twice each. The quiet voice was the normal voice clip turned down by 6 and 12 dB. "Times as loud" uses the common rule that 10 dB sounds twice as loud. Your Mac may differ.
 
 ## Install
 
